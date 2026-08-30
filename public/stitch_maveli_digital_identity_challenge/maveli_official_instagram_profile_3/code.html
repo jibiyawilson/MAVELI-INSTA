@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>maveli_official • Instagram</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1f1b13",
+                    "on-tertiary-fixed": "#00174b",
+                    "primary": "#735c00",
+                    "secondary-fixed": "#a3f69c",
+                    "tertiary-container": "#97b0ff",
+                    "surface-variant": "#eae1d4",
+                    "on-tertiary-container": "#254188",
+                    "surface-dim": "#e1d9cc",
+                    "inverse-surface": "#343027",
+                    "on-secondary-fixed-variant": "#005312",
+                    "surface-container-high": "#efe7da",
+                    "on-primary-fixed": "#241a00",
+                    "surface-container-low": "#fbf3e5",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#dbe1ff",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f8f0e2",
+                    "on-surface-variant": "#4d4635",
+                    "on-secondary-container": "#217128",
+                    "primary-fixed-dim": "#e9c349",
+                    "on-primary-fixed-variant": "#574500",
+                    "secondary": "#1b6d24",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#27438a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#b4c5ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-background": "#1f1b13",
+                    "surface": "#ffffff",
+                    "on-secondary-fixed": "#002204",
+                    "on-primary-container": "#554300",
+                    "tertiary": "#415ba4",
+                    "primary-fixed": "#ffe088",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f5eddf",
+                    "surface-bright": "#fff8f0",
+                    "outline": "#7f7663",
+                    "inverse-primary": "#e9c349",
+                    "outline-variant": "#dbdbdb",
+                    "surface-container-highest": "#eae1d4",
+                    "primary-container": "#d4af37",
+                    "secondary-fixed-dim": "#88d982",
+                    "background": "#ffffff",
+                    "surface-tint": "#735c00",
+                    "secondary-container": "#a0f399"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "section-gap": "120px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "label-sm": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Style+Script&display=swap');
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .inst-gradient {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+        
+        .story-ring {
+            padding: 3px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            border-radius: 50%;
+        }
+        
+        .story-ring-highlight {
+            padding: 2px;
+            background: #dbdbdb;
+            border-radius: 50%;
+        }
+        
+        .ig-logo {
+            font-family: 'Style Script', cursive;
+            font-size: 28px;
+        }
+    </style>
+</head>
+<body class="bg-white text-black antialiased flex min-h-screen">
+<!-- Top Navigation (Mobile) -->
+<nav class="w-full h-16 md:hidden flex items-center justify-between px-4 sticky top-0 z-50 bg-white border-b border-gray-300">
+<div class="text-xl font-semibold flex items-center gap-1 cursor-pointer">
+<span>maveli_official</span>
+<span class="material-symbols-outlined text-blue-500 text-sm" data-weight="fill">verified</span>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+<div class="flex items-center gap-4 cursor-pointer">
+<span class="material-symbols-outlined">alternate_email</span>
+<span class="material-symbols-outlined">add_box</span>
+<span class="material-symbols-outlined">menu</span>
+</div>
+</nav>
+<!-- Left Sidebar (Desktop) -->
+<nav class="hidden md:flex flex-col py-8 px-3 h-screen justify-between fixed left-0 top-0 w-[244px] border-r border-gray-300 bg-white z-50">
+<div>
+<div class="ig-logo mb-10 px-4 cursor-pointer">
+            Instagram
+        </div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">home</span>
+<span class="text-[16px]">Home</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">search</span>
+<span class="text-[16px]">Search</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">explore</span>
+<span class="text-[16px]">Explore</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">movie</span>
+<span class="text-[16px]">Reels</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">chat</span>
+<span class="text-[16px]">Messages</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">favorite</span>
+<span class="text-[16px]">Notifications</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">add_box</span>
+<span class="text-[16px]">Create</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 font-bold bg-gray-100 rounded-lg" href="#">
+<div class="w-7 h-7 rounded-full overflow-hidden border border-black">
+<img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTieqTw60pePw2P1GjRk2gm3EUygrfI5eH5qTJgefugnREZjTJHcr3AygN3B2TizAyvIbEYwOTG8dYwhNUuezKRxMQ09FPRNVS9KMOxL4prTBghc8N9SYIANaVwQDmedUTCPN6bb44W2ey9ZDURy4XOTqmWZZUoNr1NUNekZ6IPiYw6RylbgLU7NjjNiVajbnf_RdBEoLf5kFovOAm7szRIinnO_GZUMtoREFLhW35lY7OkZeerE8FEQ"/>
+</div>
+<span class="text-[16px]">Profile</span>
+</a>
+</div>
+</div>
+<div>
+<a class="flex items-center gap-4 px-4 py-3 hover:bg-gray-100 rounded-lg transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform">menu</span>
+<span class="text-[16px]">More</span>
+</a>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="w-full md:ml-[244px] min-h-screen flex justify-center pb-20 md:pb-0">
+<div class="w-full max-w-[935px] px-4 md:px-5 pt-8">
+<!-- Profile Header -->
+<header class="flex flex-col md:flex-row gap-8 mb-12 items-start md:px-8">
+<div class="flex justify-center md:justify-start md:mr-10 shrink-0">
+<div class="story-ring w-[150px] h-[150px] cursor-pointer">
+<img alt="Profile Picture" class="w-full h-full rounded-full border-4 border-white object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTieqTw60pePw2P1GjRk2gm3EUygrfI5eH5qTJgefugnREZjTJHcr3AygN3B2TizAyvIbEYwOTG8dYwhNUuezKRxMQ09FPRNVS9KMOxL4prTBghc8N9SYIANaVwQDmedUTCPN6bb44W2ey9ZDURy4XOTqmWZZUoNr1NUNekZ6IPiYw6RylbgLU7NjjNiVajbnf_RdBEoLf5kFovOAm7szRIinnO_GZUMtoREFLhW35lY7OkZeerE8FEQ"/>
+</div>
+</div>
+<div class="flex flex-col gap-5 w-full pt-2">
+<div class="flex flex-col md:flex-row md:items-center gap-4">
+<div class="flex items-center gap-2 cursor-pointer">
+<h2 class="text-xl md:text-[20px] font-normal">maveli_official</h2>
+<span class="material-symbols-outlined text-[#0095F6] text-[18px]" data-weight="fill" title="Verified">verified</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="bg-[#0095F6] text-white px-5 py-1.5 rounded-lg text-sm font-semibold hover:bg-[#1877F2] transition-colors">Follow</button>
+<button class="bg-[#EFEFEF] text-black px-5 py-1.5 rounded-lg text-sm font-semibold hover:bg-[#DBDBDB] transition-colors">Message</button>
+<button class="p-1 hover:opacity-80 cursor-pointer">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+</div>
+<ul class="hidden md:flex gap-10 text-[16px]">
+<li><span class="font-semibold">108</span> posts</li>
+<li class="cursor-pointer"><span class="font-semibold">250K</span> followers</li>
+<li class="cursor-pointer"><span class="font-semibold">108</span> following</li>
+</ul>
+<div class="text-[14px] leading-snug">
+<h1 class="font-semibold">King Mahabali 👑</h1>
+<p class="whitespace-pre-line mt-1">King of the Golden Era 👑
+Annual Kerala visitor 🌴
+Sadya &gt; Everything 🍚
+Trying to understand Gen-Z since 2026 💀
+👇 Ask Maveli anything</p>
+<a class="text-[#00376B] font-semibold hover:underline mt-1 inline-flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-[14px]">link</span>
+                        maveli.liedetector.com
+                    </a>
+</div>
+</div>
+</header>
+<!-- Mobile Stats -->
+<ul class="flex md:hidden justify-around border-t border-gray-300 py-3 text-[14px] text-center">
+<li class="flex flex-col"><span class="font-semibold">108</span> <span class="text-gray-500">posts</span></li>
+<li class="flex flex-col"><span class="font-semibold">250K</span> <span class="text-gray-500">followers</span></li>
+<li class="flex flex-col"><span class="font-semibold">108</span> <span class="text-gray-500">following</span></li>
+</ul>
+<!-- Story Highlights -->
+<div class="flex gap-4 md:gap-8 overflow-x-auto pb-6 mb-8 scrollbar-hide px-2">
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="ONAM 🌼" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzcqXm8WvvLLY8dR1DBfBPc0o5p0Tl8xOSZU6OGaseGPD12DaYh0eESdlrEJIY0ZhuIAjvdam6CfuVFuc76zTYbz4z51KD0S9VqXZTwXKQyFi_zg7GLmjarf97ZLraMpDXXc8xBTVPgxrhhfD3NoohLNRyZzK3vX019du8M7wh8rtPQKmVYGLxM-I6HYclL7Ee7RTeaoGUV6-8kmUolWFVEUGRWNq86o_V8vVICZr_kYnHB0964MKJ6w"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">ONAM 🌼</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="SADYA 🍚" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtQs74-WcAN8KxWBbsfW0_dVnTHhbFM4cad67YxkkHMexmrddMELtvwVmg053P7eWkKgqm4QGjLdV_HaTD8U_7d-5cjGUYQHlxU0Q9RPqx58CV_UB_AirB__0VCazUkUTDSiobymXboy5TAQ8vRG20tqmk98kSwkxS1zlVhQdozbC4lDzmiYBIijiMRYC1Pd5U7LLiJ2fSh_AZFpGQoiLxE8wdaPdheaepckuAEGFfWU1wx_vRzXlEAA"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">SADYA 🍚</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="KINGDOM 👑" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6YJDHyikBA4B4XeCElnW0Ytih_5ffqkE89iHsNJfdiXoYugN6ycfvLCUVAiUpq72bFA_UNBI8bzpWVWkXVkGZb0ZC8sbdOR1Mi0TN65ixhzcZKqSsJZo0T9rEWAFmp7lexg7XHNBWFI-odzbiRqpIbBBfRmLUiM8vSI6GZXpwOSocUUmjh2Oyoedz9Q6lSW01q75NdjMOa3tipGTqfXrk4gNEoY8ck4F_6lZQH0kCCw4cMW4z19Gjdg"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">KINGDOM 👑</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="KERALA 🌴" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn4iA-WjJ2dVRF4amJqUXgr8aoeEKjVnKwjpiwitoNdSNbLA9SYwAKCn6foByiGBSHUftMD40OgRVtNG3TjumCl-JF4ozQlWW6t7GGPb1EUZcCQlH0Lpc4yY8dKyGuA7lRKUtKgehEbjRv0GG6bKHAAx4xBfXLhyQ9ID0W27fc36ODJwiJ2Bs_MCwP0fTeGTeuP3Bimay5VRmYsO4O3fqXINceMNHWHKkTTgBjHe62QiwV3nnjDQbG2g"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">KERALA 🌴</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="LIFE 📸" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8JIclj1KCuwLFu9G5fo3nVYXTPOAKbv5YQoR3T9FVXU-OP_0WR38GbbIkmq1sEmfg17gP9cSLEAXaCFlyMX5bDZLWRbo6AC3QCh3SVwJyD8bzag86aPCvWXC-l6RvvJI19PcUjpa8lmNu6be4GAgjzi3aXdJi-y0_KspNK1bCwAOPP5sOj-3M4enFY33sC1xA5Ngk-bNIi7m2rtiFD46aYHD6bgicePWu-neel2t0bYxIwZQAFDGxRw"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">LIFE 📸</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="GEN-Z 💀" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR8FUdIzAZ5b_qqEZaTUQIHoJCC5dSdVH50az0r0KXgupNDSuCzzEjQ9XP9N2erG5wtW2ncqN4UP-DM_NM0JIOsF25MsRCA354YSbpJ_L-cZpRwvQPfO3CUJwo211I4x57-1-AXp2h3v1oq2W3iYqZVZ_78c-DAYqJKNUmIGnNtC80-kvpGb2IIHBsajB65WF5XOFkEQV3Dz-Oy6v-xN77fnTEhjNahtPdCKhQQfKWFROIaOdnnNL4ow"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">GEN-Z 💀</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="DELHI 🇮🇳" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuEj1TD-1Jerv1KlYfNiTljjzVNJiDYFBIiTNFeaqLV031S3nQP8U6jfvdXZ2ftJc4jB3mlFpbf7R3KfVKtRvwpz8QLpTrrwqH6xkckbf26HsSzXt67MhbCazNqx15q81WKuXSMq4wTzXJF0GrXzxE8djN3q1M-GqHTYBc0E_ImKIrr9MmQ-LIP5Gpt2TqPUTVgj5nysU9fFmNNoPBB_dLNluvCFEK790YeawPoPMZAuV3EmHMi8U3Sw"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">DELHI 🇮🇳</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] story-ring-highlight group-hover:opacity-80 transition-opacity">
+<img alt="MEMES 😂" class="w-full h-full rounded-full object-cover border-[3px] border-white" src="https://lh3.googleusercontent.com/aida/AEtjO1XwTQ3jq0GQwomR76owyMTVa4a9rVAYBz_wqiGX8PghkQ_GuGxM0_u6I5f1thO76I0p5oSNjJ_1YhZXI0nBiKf4xGGiisAlCZzYX1YER3dgrj2p0WRCrdzm_S38GWm9PF5wmiCiw4uFI2B6IwMNUUYD6K3lwyk7tgIhZUA9LI-ZkHhO9vMHoE4r-lSV6ix5U1LRfEZ-tvqvwHZoWLp8BlG0o0a_pGOw7izzx_sfXthXKuyUdBtIPj00vBk"/>
+</div>
+<span class="text-xs font-semibold text-center truncate w-full">MEMES 😂</span>
+</div>
+</div>
+<!-- Tabs -->
+<div class="flex justify-center border-t border-gray-300 text-[12px] font-semibold tracking-widest text-gray-500 uppercase mt-4">
+<div class="flex gap-12 md:gap-16">
+<a class="flex items-center gap-1.5 h-[52px] border-t border-black text-black" href="#">
+<span class="material-symbols-outlined text-[14px]">grid_on</span>
+<span class="hidden md:inline">POSTS</span>
+</a>
+<a class="flex items-center gap-1.5 h-[52px] hover:opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[14px]">movie</span>
+<span class="hidden md:inline">REELS</span>
+</a>
+<a class="flex items-center gap-1.5 h-[52px] hover:opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[14px]">assignment_ind</span>
+<span class="hidden md:inline">TAGGED</span>
+</a>
+</div>
+</div>
+<!-- Posts Grid -->
+<div class="grid grid-cols-3 gap-1 pb-8">
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-MImWD8c2i2eEKpotarqZDx93aKvd534zl3M6KNVG0Y4E7k4wYFpGz6XD_OJ86CCBtF_uFHAX4HhFtAJrfEkGSdalZSn9d4sRT6VS93CI7bFs7AbU6qQHk1pQInP3xMhtEF2qWmwW4X_my2DlzKlRLVPdmd-eogKeGUbf0QnycKqJMKcirCvQC54FT177VfLRYi9C1dC8AqiD5w1WyGs1Tzm6jIb5LkaP759aV0Co-K0jdpHn8RVHAQ"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>12.4K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>184</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChc-5_ZbQaQ2yKr0LjfJKThtLjq_ttdFGCn9My-7MUCnRWZUtPXrti4soICl1i16Vwfsj4sm3BjWNg5BCW6i4bV8bOEADawche1DNjdOl3urQnzqgWOw4jdbY__q_98T3Br6ouPifeip0dxmd_fPGrE4cvi0mLlrFNenQVR4wwx3n_PTujFxLr7Q-r6KapYbAdDjVm5_tGteCAzTx551kahdHCiKrB4pxUJzNMiRkFSZDulXEtDoPnvQ"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>45.2K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>892</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBR8FUdIzAZ5b_qqEZaTUQIHoJCC5dSdVH50az0r0KXgupNDSuCzzEjQ9XP9N2erG5wtW2ncqN4UP-DM_NM0JIOsF25MsRCA354YSbpJ_L-cZpRwvQPfO3CUJwo211I4x57-1-AXp2h3v1oq2W3iYqZVZ_78c-DAYqJKNUmIGnNtC80-kvpGb2IIHBsajB65WF5XOFkEQV3Dz-Oy6v-xN77fnTEhjNahtPdCKhQQfKWFROIaOdnnNL4ow"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>38.1K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>540</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 4" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuEj1TD-1Jerv1KlYfNiTljjzVNJiDYFBIiTNFeaqLV031S3nQP8U6jfvdXZ2ftJc4jB3mlFpbf7R3KfVKtRvwpz8QLpTrrwqH6xkckbf26HsSzXt67MhbCazNqx15q81WKuXSMq4wTzXJF0GrXzxE8djN3q1M-GqHTYBc0E_ImKIrr9MmQ-LIP5Gpt2TqPUTVgj5nysU9fFmNNoPBB_dLNluvCFEK790YeawPoPMZAuV3EmHMi8U3Sw"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>22.5K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>210</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 5" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-s981EBR3cSNS_Qy1g0khEtw4JNZ73Qjjl-9KDUUonq3SnsRF7yyj7k9P1LLWFb9gzsHLa48Cxn-BDEDcA97p7YoopaomHvzuWejhi2HBBVGpNRDRe3_E63A--yKDljWd-lwKZNRyQodsUgsHIFmMlkjFGGjl6-scgbXJdcECnJA6n5SMz9tBGaTl31z7L-DgNRZsLGwu8luhPC3NnW6l7RrPhTGylZjjqPfX4bGhZhsd2PIaEI67Bg"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>18.9K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>145</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 6" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4uExfAMPz9ALHrHMmPuTQQs_p0Fq20p9cWOm43E60QNxG-FOARoxRfN_Thuz5Pw4oaSdzkkvbIo_KoaiHpt3q9NvpLUfBU4Uuv4ykErYRC2tEsbgwD4IHT7i0M3_lN9-hjweCqrGPkbnLB3XIQkaEpv70KhltCOYtHWHqiDt9ammt2OFJRLgqF3UAe_yNcFEx21PsXZZK7ktE7nDnXvzL5sr7FF7b0bOJ0LWcxqTjxqT-oFqIPXHLag"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>56.7K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>1.2K</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 7" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0FRvVuSlV6feedZ1pq8mRzGskLcoLvAiX31-4kkE63pCLbuCfSPI0A7jX-UROVXg_F66ZHb6dXqGdajZRqGZKtx6-TjZplDhXkIAqYqD0tsJ65cG2giLU6QT9iXLpN8o4EPyNk2OT9XYgu9OTxi0CXJwd-Vo0GyEmaoWZ3OS5GrUYfM4w7oH9AYCnsXzOFXhvOj4yovqZ4AJHuUTV19rYYpmCmxHaqp5pWah9cqOJ0-M1AQsjllpjwA"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>29.3K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>302</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 8" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsPLp0ruvPuevGARvJQfoNS95RFrTTjELcXsMyNQZ1cNkn8mZrw09uhbcbJUWCTQ03rd1doSyu-CsOBgJeu5KXYEPMitUloCmAMYtbhAshkvs8p1hmWcF5jsXiTvgUn--Oi0Bzf_r4VEclVJj9NJ0sLWFbP0jQaaLfOoZN7Z30Ek3hQaDgXyNkkfnltk_2ITUje3uUoC36fergljEXFozyKtuISc_AaNdbtWyJ27-5uzeuDBaoo0c2uw"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>61.2K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>850</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 9" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1V4_AzgL53Vmm6Ke3sWoFiWppwaqjpR3Rzqs14M8iajZfKR99eura7PN03EgVqyG98IGfulJRaQOdomtN6dQhkWfCMF-dTJDnvTHaqfSWH45z2PFz_kfpoZIaPqgO6n5OCxTkB5YIjGiDrxZAaVkN8oEkhW9uyYnzx-2XPZnseqqfI8tX3BWFAoa_gXU1QLK1c5QFOzqVFQORvUdcxwElz80HhHhqfIMMDxdgVOLUXZ6E_i8HdFk191obc"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>88.5K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>2.4K</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 10" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WGokdNWydB5taWXFrHGlDPkhRVvZedSir79bUMHZfcmUlyztbON9Anj2Uz7DA2gzLRm4ZagH0FzgXqjF9Jqcr_9oicsv1SGKk-j07cDQTtAio_hQ46buKwEOV2wF1VoxwtjhUK-orzOFyDq2HfDsXBMHKMMnoTmRoTzHN_-bAgXya5zHjnpTeiAhzljyWFTD7o-4O7MX3RXXI5dTKMbkMqFVJ1Cnu1-az0cEMk0CwU7quVsCDe1wfE6Tl3"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>42.1K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>410</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 11" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1U5oEF0yKa1YrFN34xmTsDG_sCD4croWcb42CcJDMS8MM39iemNWhrDEIDPTe--6aLV1wLgwaUkFmMiVUIGv8ydNdGcTVKaM7Fetpz0RCZc0Gx9700ZEGnEw6KUNA8vXSLMyo75rvLsyd53eZ5Ks8_mT3aulKsAoH77tNkduTbUUO3UXv1xQLeZhJj82ZAnqc2JiCr-JHxg5m21FzpAYpw81k0BHMhHPeiJnsdNPXO4A-8nT7AISiHJvFc"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>31.5K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>280</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 12" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1UZdSOiHe_7It-Fcm2BjCLIbFLh0vK6NUvrFNw_VX_elj13w7ReZnbBQBFs-YEJF7c2dgzxeCyn6uLf8wid-OqePIrPhnEM0cDmhxIrCBN8BPwSCj_uXw1WiI2ocWn9uQo29IGBAl5t17fvwaHgUlmP4ybsNl2lYe1aY2TXluYBZPaOyS3oiFhpJ3lEJ1kz67Rj5SYZjhOG1Ku2AZ9tBD2SEDZ_SCUtjI1ElIum4Kvy0mWxYFcleRSF73Hj"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>19.8K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>156</span></div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-gray-100">
+<img alt="Post 13" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XwTQ3jq0GQwomR76owyMTVa4a9rVAYBz_wqiGX8PghkQ_GuGxM0_u6I5f1thO76I0p5oSNjJ_1YhZXI0nBiKf4xGGiisAlCZzYX1YER3dgrj2p0WRCrdzm_S38GWm9PF5wmiCiw4uFI2B6IwMNUUYD6K3lwyk7tgIhZUA9LI-ZkHhO9vMHoE4r-lSV6ix5U1LRfEZ-tvqvwHZoWLp8BlG0o0a_pGOw7izzx_sfXthXKuyUdBtIPj00vBk"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">favorite</span><span>27.4K</span></div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined" data-weight="fill">mode_comment</span><span>312</span></div>
+</div>
+</div>
+</div>
+<footer class="flex flex-col items-center gap-4 py-8 text-gray-500 text-[12px]">
+<div class="flex flex-wrap justify-center gap-x-4 gap-y-2">
+<a class="hover:underline" href="#">Meta</a>
+<a class="hover:underline" href="#">About</a>
+<a class="hover:underline" href="#">Blog</a>
+<a class="hover:underline" href="#">Jobs</a>
+<a class="hover:underline" href="#">Help</a>
+<a class="hover:underline" href="#">API</a>
+<a class="hover:underline" href="#">Privacy</a>
+<a class="hover:underline" href="#">Terms</a>
+<a class="hover:underline" href="#">Locations</a>
+<a class="hover:underline" href="#">Instagram Lite</a>
+<a class="hover:underline" href="#">Threads</a>
+<a class="hover:underline" href="#">Contact Uploading &amp; Non-Users</a>
+<a class="hover:underline" href="#">Meta Verified</a>
+</div>
+<div class="flex gap-4">
+<select class="bg-transparent text-gray-500 border-none text-[12px] cursor-pointer focus:ring-0">
+<option>English</option>
+</select>
+<span>© 2026 Instagram from Meta</span>
+</div>
+</footer>
+</div>
+</main>
+<!-- Bottom Navigation (Mobile) -->
+<nav class="w-full h-12 md:hidden flex items-center justify-around fixed bottom-0 z-50 bg-white border-t border-gray-300">
+<a class="p-2 text-black hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-3xl">home</span>
+</a>
+<a class="p-2 text-black hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-3xl">search</span>
+</a>
+<a class="p-2 text-black hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-3xl">movie</span>
+</a>
+<a class="p-2 text-black hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-3xl">add_box</span>
+</a>
+<a class="p-1 rounded-full overflow-hidden w-8 h-8 border border-black" href="#">
+<img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTieqTw60pePw2P1GjRk2gm3EUygrfI5eH5qTJgefugnREZjTJHcr3AygN3B2TizAyvIbEYwOTG8dYwhNUuezKRxMQ09FPRNVS9KMOxL4prTBghc8N9SYIANaVwQDmedUTCPN6bb44W2ey9ZDURy4XOTqmWZZUoNr1NUNekZ6IPiYw6RylbgLU7NjjNiVajbnf_RdBEoLf5kFovOAm7szRIinnO_GZUMtoREFLhW35lY7OkZeerE8FEQ"/>
+</a>
+</nav>
+</body></html>

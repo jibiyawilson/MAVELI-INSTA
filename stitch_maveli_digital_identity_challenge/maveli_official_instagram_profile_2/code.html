@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Instagram • @maveli_official</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#f8f0e2",
+                        "outline-variant": "#d0c5af",
+                        "on-surface-variant": "#4d4635",
+                        "surface": "#fff8f0",
+                        "on-background": "#1f1b13",
+                        "on-secondary-fixed-variant": "#005312",
+                        "on-secondary-fixed": "#002204",
+                        "on-tertiary-container": "#254188",
+                        "tertiary": "#415ba4",
+                        "tertiary-fixed-dim": "#b4c5ff",
+                        "primary-container": "#d4af37",
+                        "surface-bright": "#fff8f0",
+                        "surface-container-highest": "#eae1d4",
+                        "inverse-primary": "#e9c349",
+                        "on-primary-fixed": "#241a00",
+                        "primary": "#735c00",
+                        "background": "#fff8f0",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#ffe088",
+                        "error": "#ba1a1a",
+                        "surface-container": "#f5eddf",
+                        "on-tertiary-fixed-variant": "#27438a",
+                        "outline": "#7f7663",
+                        "secondary-fixed": "#a3f69c",
+                        "surface-variant": "#eae1d4",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-secondary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-container": "#554300",
+                        "surface-container-high": "#efe7da",
+                        "surface-dim": "#e1d9cc",
+                        "secondary-fixed-dim": "#88d982",
+                        "surface-container-low": "#fbf3e5",
+                        "tertiary-fixed": "#dbe1ff",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#1b6d24",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-surface": "#1f1b13",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#343027",
+                        "tertiary-container": "#97b0ff",
+                        "secondary-container": "#a0f399",
+                        "surface-tint": "#735c00",
+                        "on-secondary-container": "#217128",
+                        "on-tertiary-fixed": "#00174b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "20px",
+                        "stack-lg": "32px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "display-lg": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "1.2", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .ig-gradient {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+        .story-ring {
+            padding: 2px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            border-radius: 50%;
+        }
+        .story-inner {
+            background: white;
+            padding: 2px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex">
+<!-- Desktop Sidebar (Hidden on mobile) -->
+<nav class="hidden md:flex fixed left-0 top-0 h-screen w-64 border-r border-outline-variant bg-surface dark:bg-surface-dim flex-col py-8 px-3 justify-between z-40">
+<div>
+<a class="block font-display-lg text-display-lg text-primary dark:text-primary-fixed mb-10 px-4" href="#">OnamGram</a>
+<div class="space-y-1">
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-body-md">Home</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-body-md">Search</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-body-md">Explore</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="movie">movie</span>
+<span class="font-body-md">Reels</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-body-md">Messages</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+<span class="font-body-md">Notifications</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant dark:text-on-surface-variant hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="add_box">add_box</span>
+<span class="font-body-md">Create</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface dark:text-on-surface font-bold scale-105 transition-transform bg-surface-container-high rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="person" data-weight="fill" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-body-md font-bold">Profile</span>
+</a>
+</div>
+</div>
+<div>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+<span class="font-body-md">More</span>
+</a>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-1 md:ml-64 w-full max-w-[1000px] mx-auto min-h-screen">
+<!-- Mobile Header (Hidden on desktop) -->
+<header class="w-full h-16 md:hidden flex items-center justify-between px-4 sticky top-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<h1 class="font-headline-md text-headline-md text-on-surface">maveli_official</h1>
+<div class="flex gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:opacity-80 transition-opacity" data-icon="history">history</span>
+<span class="material-symbols-outlined cursor-pointer hover:opacity-80 transition-opacity" data-icon="settings">settings</span>
+</div>
+</header>
+<div class="pt-8 px-4 md:px-8 pb-16">
+<!-- Profile Header Section -->
+<section class="flex flex-col md:flex-row gap-8 mb-12 items-start md:items-center">
+<!-- Profile Image -->
+<div class="flex-shrink-0 mx-auto md:mx-0 w-32 h-32 md:w-40 md:h-40 rounded-full story-ring cursor-pointer">
+<div class="w-full h-full story-inner rounded-full overflow-hidden">
+<img alt="Profile picture of King Mahabali, traditional Kerala King with crown and golden ornaments, warm smile, professional photography style. Light mode aesthetic with primary gold accents." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1UHxr8ForYHQAB2vKJAgi0u68tpAKtP3IO3owGSzL9f_6R77Dqati6zvL5-IURDcFqJnn7imhC8JUo7lx-w8PKyvAeoicEstMHpMg9vyjzusz8LacXPQwAQgphv3AjzilYBAfWtsftA13tbz4L7KGU4dAihZHXzjyLcT8J1rmpX6ppkQpQ1bdWE_1JRDsEMsD_nl4xs4ON-ipfnyiQ5AMgE4HFT4PhaK9GJ-ogvT8vJaD3bOtm1FMJYt-WC"/>
+</div>
+</div>
+<!-- Profile Info -->
+<div class="flex-1 flex flex-col gap-4 w-full">
+<!-- Username & Actions -->
+<div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
+<div class="flex items-center gap-2">
+<h2 class="text-xl md:text-2xl font-semibold">maveli_official</h2>
+<span class="material-symbols-outlined text-blue-500 text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex gap-2 w-full md:w-auto">
+<button class="flex-1 md:flex-none bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-semibold px-4 py-1.5 rounded-lg text-sm transition-colors">Edit profile</button>
+<button class="flex-1 md:flex-none bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-semibold px-4 py-1.5 rounded-lg text-sm transition-colors">View archive</button>
+<button class="p-1.5 bg-surface-container-high hover:bg-surface-container-highest rounded-lg transition-colors hidden md:block">
+<span class="material-symbols-outlined text-on-surface" data-icon="settings">settings</span>
+</button>
+</div>
+</div>
+<!-- Stats -->
+<ul class="flex gap-8 md:gap-10 py-2 border-t border-b md:border-none border-outline-variant -mx-4 px-4 md:px-0 md:mx-0 justify-around md:justify-start">
+<li class="flex flex-col md:flex-row md:gap-1 text-center md:text-left"><span class="font-bold text-on-surface">1,008</span> <span class="text-on-surface-variant">posts</span></li>
+<li class="flex flex-col md:flex-row md:gap-1 text-center md:text-left"><span class="font-bold text-on-surface">250K</span> <span class="text-on-surface-variant">followers</span></li>
+<li class="flex flex-col md:flex-row md:gap-1 text-center md:text-left"><span class="font-bold text-on-surface">108</span> <span class="text-on-surface-variant">following</span></li>
+</ul>
+<!-- Bio -->
+<div class="text-sm md:text-base text-on-surface">
+<h3 class="font-bold pb-1">King Mahabali 👑</h3>
+<p class="whitespace-pre-line text-on-surface-variant">King of the Golden Era 👑
+                        Annual Kerala visitor 🌴
+                        Sadya &gt; Everything 🍚
+                        Trying to understand Gen-Z since 2026 💀
+                        👇 Ask Maveli anything</p>
+<a class="text-tertiary hover:underline font-semibold flex items-center gap-1 mt-1" href="#">
+<span class="material-symbols-outlined text-[16px]" data-icon="link">link</span>
+                            maveli.liedetector.com
+                        </a>
+</div>
+</div>
+</section>
+<!-- Story Highlights -->
+<section class="flex gap-4 md:gap-8 overflow-x-auto pb-6 scrollbar-hide mb-8">
+<!-- Highlight 1 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer min-w-[70px]">
+<div class="w-16 h-16 rounded-full border border-outline-variant p-0.5">
+<div class="w-full h-full bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="festival">festival</span>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface truncate w-full text-center">Onam</span>
+</div>
+<!-- Highlight 2 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer min-w-[70px]">
+<div class="w-16 h-16 rounded-full border border-outline-variant p-0.5">
+<div class="w-full h-full bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="restaurant">restaurant</span>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface truncate w-full text-center">Sadya</span>
+</div>
+<!-- Highlight 3 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer min-w-[70px]">
+<div class="w-16 h-16 rounded-full border border-outline-variant p-0.5">
+<div class="w-full h-full bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="account_balance">account_balance</span>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface truncate w-full text-center">Kingdom</span>
+</div>
+<!-- Highlight 4 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer min-w-[70px]">
+<div class="w-16 h-16 rounded-full border border-outline-variant p-0.5">
+<div class="w-full h-full bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="park">park</span>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface truncate w-full text-center">Kerala</span>
+</div>
+<!-- Highlight 5 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer min-w-[70px]">
+<div class="w-16 h-16 rounded-full border border-outline-variant p-0.5">
+<div class="w-full h-full bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="groups">groups</span>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface truncate w-full text-center">People</span>
+</div>
+<!-- Highlight 6 -->
+<div class="flex flex-col items-center gap-2 cursor-pointer min-w-[70px]">
+<div class="w-16 h-16 rounded-full border border-outline-variant p-0.5">
+<div class="w-full h-full bg-surface-container-highest rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-outline" data-icon="history_edu">history_edu</span>
+</div>
+</div>
+<span class="text-xs font-semibold text-on-surface truncate w-full text-center">Memories</span>
+</div>
+</section>
+<!-- Tabs -->
+<div class="border-t border-outline-variant flex justify-center gap-12 md:gap-16">
+<button class="flex items-center gap-2 py-4 border-t border-on-surface text-on-surface font-semibold text-xs tracking-widest uppercase">
+<span class="material-symbols-outlined text-[14px]" data-icon="grid_on">grid_on</span>
+<span class="hidden md:inline">Posts</span>
+</button>
+<button class="flex items-center gap-2 py-4 border-t border-transparent text-on-surface-variant hover:text-on-surface font-semibold text-xs tracking-widest uppercase transition-colors">
+<span class="material-symbols-outlined text-[14px]" data-icon="movie">movie</span>
+<span class="hidden md:inline">Reels</span>
+</button>
+<button class="flex items-center gap-2 py-4 border-t border-transparent text-on-surface-variant hover:text-on-surface font-semibold text-xs tracking-widest uppercase transition-colors">
+<span class="material-symbols-outlined text-[14px]" data-icon="bookmark_border">bookmark_border</span>
+<span class="hidden md:inline">Saved</span>
+</button>
+<button class="flex items-center gap-2 py-4 border-t border-transparent text-on-surface-variant hover:text-on-surface font-semibold text-xs tracking-widest uppercase transition-colors">
+<span class="material-symbols-outlined text-[14px]" data-icon="account_box">account_box</span>
+<span class="hidden md:inline">Tagged</span>
+</button>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-3 gap-1 md:gap-2 lg:gap-4 mt-1">
+<!-- Post 1 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="A realistic photograph of King Mahabali arriving in Kerala like a global celebrity. He wears a majestic traditional Kerala royal outfit (mundu and gold ornaments) but paired with modern designer sunglasses and high-end luggage. He is stepping out of a premium vehicle, paparazzi flashes in the background. Traditional Kerala village setting. Professional photography, high-end travel influencer style. Light, bright aesthetic." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6Yjd6LPvKNDp9AdQ1UXGOoLz1z8Gtc5qwUvu3ugEQeFJsy8UJb69rfJpDpM-JhKyjj-TkuSNGacmw9g2b7lAH4CuPd8nD5ji__Z8VoxKbkWoMiqg6r6MMNAujCjqQvObugg0Y7jkuHcdRwhcMk87sGt39Lz2sf_xws5EU3G_fU0GoXJhMC2l-pV8d-pbof8fnJ1Z6Hn2e_15jn3OD7xSsjRMtf1BVmN_R-yIwHVN212zLV6rY5F0oDQ"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 24.5K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 842</span>
+</div>
+</div>
+</div>
+<!-- Post 2 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="A grand, traditional Kerala Sadya served on a fresh green banana leaf. Dozens of colorful dishes, rice, and papadum. Authentic Kerala feast, top-down professional food photography. Warm, rich colors with bright natural lighting." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XlkViOj7ksMXoIEBh-InNcJSOXYkw6OdzS9xo_0nK8hChQUrO8e9eGUoWChQ0WaQ--uzJdHtvg3BkUwfQYIZoYVt18W4I_hAEa1XFlhWgaWG8XuCAD0bNAH135_MA2RehcJzdvzoIdB_xBU7HHUIMEaZF8kzfu4gwpUpKG_E0Nf1Ned_ehcLclhuGtQgIw5VkvAe6kcDdFG-r50l-oR4IfyqB8dvFoQ1bf2NQuVI3FS1h-U8nKthIdmPI"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 45.2K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 1.2K</span>
+</div>
+</div>
+</div>
+<!-- Post 3 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="A stylish, cinematic portrait of King Mahabali wearing traditional royal clothing but posing like a modern Instagram influencer. Regal, high-fashion photography style, soft bokeh background of a Kerala palace. Warm golden hour lighting." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1UkbvCwUK1FEBhWQTyO4t3PBwPVlLfF08uZJauMiCh9asW6_K2LnMGaF4iOf3qdOLU96mr4Xwku5h2ELbC3yrhDarxl84c5DyxoePYXfzj15P_2sW8UQSp7WB8yzMhEsc651Mpfnt3BOYvzVSRPRMFp6G-K2OgACWRydSMoys0BeZOZeoKkyNVd8yvzEp-3BMJJcTJlKgueqs0UO9wyXM8WqPvNukiKl6loLpcf16CvhqhOseNJimBw-dE6"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 12.1K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 430</span>
+</div>
+</div>
+</div>
+<!-- Post 4 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="A humorous photograph of King Mahabali sitting in the back of a luxury car, looking frustrated and stuck in heavy Kerala traffic. Outside the window, a line of cars and buses. He is wearing his crown and royal ornaments. Cinematic lighting, realistic texture. Bright daylight setting." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3gg2QoDbM725WNBYlY0FEmmL5dXyP0XWolfLhkUZuq1_odBOwCCUadAGNollOsPePkvGOjJ4h5f30n8-WSKc_K6z4i_leMJ36FuKg4yxD5mcfDDmpLvKtvWEhJGlaPUy4MVj6xxtQdpuTR23fw3L2ruPi1adlEhU0msQiILTC1Ygfq1XgKFo54UiNncFD2Sdyi_QXD-htoHUVoDz8eJKXW1Q3SnaltUDa5kq0s4VxcQxke5nBm6JLXQ"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 89K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 3.4K</span>
+</div>
+</div>
+</div>
+<!-- Post 5 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="A satirical photograph of King Mahabali in Delhi, looking completely confused and overwhelmed in a crowd of Gen-Z protesters. The protesters are holding smartphones and placards. Maveli is in full royal attire with a crown. High-quality photojournalism style, bright daylight outdoor setting." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrX3oPmss9hF5roy7eXrh8yG9mE98bM_MJiCMD_M_5hjCF3OWIYt4DVhkQUtiBI8FjbQB_LQvVgbtklZNhTLFUY5p_hVu9hh_sG32U_PH9OtOoKgspqR0GlimCaKVqOTS6uwPSq41-1jHbxIVZ97jKCpc3XwHsG81e8xegixwAi5c1j8_xJGXGTawn9Q8WKPAQJQlfeXAF1BGTGqTqJTB5wxau3fX3g--8nUIsvgcfD6WQcecMXgh9Og"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 150K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 5.8K</span>
+</div>
+</div>
+</div>
+<!-- Post 6 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="A high-quality Instagram post image: King Mahabali taking a humorous modern smartphone selfie. He is holding the phone up, wearing his crown, with a funny checking the kingdom expression. Modern smartphone camera quality. Bright indoor lighting." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1Vlawsuw8RFz9OYN95KXdQzZnhGxdMJqX3z8nLIjM1p3UYd2emu7sUCzyCq6olzqeWPTHOcPi-R89Wso2c7KGBlmiIZjZYRHOwrv1FgiZNSgE8L0TAtMD-O5JNpsjc1TGHui1bE2FUAgL65kG9squHGuA6iLBV9UplUv3T4nfCXlzKp5pHLXTEYqNJ-cGtQIx99EayEF427aeP4NTm9x7G9Ngmb-Z-CC2utTFiYoCmV8t0RJBNgyGoyNB_R"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 33.2K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 920</span>
+</div>
+</div>
+</div>
+<!-- Post 7 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="An Instagram DM screenshot post. A conversation between a fan and @maveli_official. Clean, accurate Instagram Dark Mode UI. High contrast clean text rendering." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6MqBXjL9eGYybkw-JS9qFN7jUu1l2hj3Pk5FQ111-ydroqrMyZpEDTCxII2qIbzZCO5PSGxaaZvqY-fInkA8GeVNwLd4t4pyQTXQ9SGiboAbeCn-OM1nkW6AT_Gxr2AEpIPWPZide8V_pybCmFsqUkqTwG4TIY-gTkrO1mjShajaKY8sQIbqi3F_rguLNud9hIKDNGOYfIk7FjofKIoxIpsoQ3S0oPbaRGF2skqL8qt-OadZF2T1cVg"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 41K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 1.5K</span>
+</div>
+</div>
+</div>
+<!-- Post 8 -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<img alt="A Maveli Spotify Wrapped 2026 graphic. Styled exactly like the Spotify Wrapped social sharing cards. Vibrant colors (greens, oranges, golds). Clean, modern graphic design. Bright colorful aesthetic." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxw2NEoKxZAlVkzAgWNV89ixuR9m80i4vLaCxTtEX-vlk9fsyKX-SDs_BKXJKURDnbXRH7ynfYI-udSh2Fa0CcseoDhVuneVHg6gmsmsnH9brl4Jj7eETzfl_-owtC4mlrGIrzUbUpdMIMHXQXucZfzV8F2vvSuEaHEhc_ckk6EilLCQohQPOOxckFmMOSYRcqLQLPDqwoZsJ08ZQ4qr-AA42cBGK87NhaTEJa1bD9B8nr_w8Ig_b8rQ"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="favorite" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span> 55.4K</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 2.1K</span>
+</div>
+</div>
+</div>
+<!-- Post 9 (Reel) -->
+<div class="aspect-square relative group cursor-pointer bg-surface-container-lowest">
+<div class="absolute top-2 right-2 z-10 text-white drop-shadow-md">
+<span class="material-symbols-outlined" data-icon="movie">movie</span>
+</div>
+<img alt="A realistic Instagram Reel thumbnail showing King Mahabali dancing enthusiastically during an Onam celebration. Motion blur, vibrant colors. Professional cinematic quality. Bright festive setting." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-E_WECanppOiL9Pi3Z5LKF-6kj-WpIZqLpXQZYahbva0FbF5M7RU67OjV55GebSGnayuFjxFFHKgnycU1kxN4y6rVGY76HyjR50Ywql3A9r9BAWd0VsRfLszXVc4XqLyGZgJF7sgM4r73YcqSMgr53tB9agn2aTj2Yw74Yk1DGGbi65voZZ3yomnbnno5SorhFl2_x3qHrbg_tIsxRHaUumW9U_bjVsymmWzadg2YOZh1MFOpw9CxGQ"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-center items-center gap-4 text-white p-4">
+<div class="flex gap-6">
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="play_arrow" data-weight="fill" style="font-variation-settings: 'FILL' 1;">play_arrow</span> 1.2M</span>
+<span class="flex items-center gap-2 font-bold"><span class="material-symbols-outlined" data-icon="chat_bubble" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat_bubble</span> 8.9K</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer spacing -->
+<div class="h-20 md:hidden"></div>
+</div>
+</main>
+<!-- Mobile Bottom Navigation (Hidden on md and above) -->
+<nav class="md:hidden fixed bottom-0 w-full bg-surface border-t border-outline-variant flex justify-around items-center h-14 z-50">
+<a class="p-2 text-on-surface-variant" href="#"><span class="material-symbols-outlined" data-icon="home">home</span></a>
+<a class="p-2 text-on-surface-variant" href="#"><span class="material-symbols-outlined" data-icon="search">search</span></a>
+<a class="p-2 text-on-surface-variant" href="#"><span class="material-symbols-outlined" data-icon="add_box">add_box</span></a>
+<a class="p-2 text-on-surface-variant" href="#"><span class="material-symbols-outlined" data-icon="movie">movie</span></a>
+<a class="p-2 text-on-surface" href="#"><span class="material-symbols-outlined" data-icon="person" data-weight="fill" style="font-variation-settings: 'FILL' 1;">person</span></a>
+</nav>
+</body></html>

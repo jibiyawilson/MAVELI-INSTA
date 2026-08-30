@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>maveli_official • Instagram</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1f1b13",
+                    "on-tertiary-fixed": "#00174b",
+                    "primary": "#735c00",
+                    "secondary-fixed": "#a3f69c",
+                    "tertiary-container": "#97b0ff",
+                    "surface-variant": "#eae1d4",
+                    "on-tertiary-container": "#254188",
+                    "surface-dim": "#e1d9cc",
+                    "inverse-surface": "#343027",
+                    "on-secondary-fixed-variant": "#005312",
+                    "surface-container-high": "#efe7da",
+                    "on-primary-fixed": "#241a00",
+                    "surface-container-low": "#fbf3e5",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#dbe1ff",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f8f0e2",
+                    "on-surface-variant": "#4d4635",
+                    "on-secondary-container": "#217128",
+                    "primary-fixed-dim": "#e9c349",
+                    "on-primary-fixed-variant": "#574500",
+                    "secondary": "#1b6d24",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#27438a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed-dim": "#b4c5ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-background": "#1f1b13",
+                    "surface": "#fff8f0",
+                    "on-secondary-fixed": "#002204",
+                    "on-primary-container": "#554300",
+                    "tertiary": "#415ba4",
+                    "primary-fixed": "#ffe088",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#f5eddf",
+                    "surface-bright": "#fff8f0",
+                    "outline": "#7f7663",
+                    "inverse-primary": "#e9c349",
+                    "outline-variant": "#d0c5af",
+                    "surface-container-highest": "#eae1d4",
+                    "primary-container": "#d4af37",
+                    "secondary-fixed-dim": "#88d982",
+                    "background": "#fff8f0",
+                    "surface-tint": "#735c00",
+                    "secondary-container": "#a0f399"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "stack-lg": "32px",
+                    "section-gap": "120px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "label-sm": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .inst-gradient {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        }
+        
+        .story-ring {
+            padding: 2px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased flex min-h-screen">
+<!-- Top Navigation (Mobile) -->
+<nav class="w-full h-16 md:hidden flex items-center justify-between px-4 sticky top-0 z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant">
+<div class="font-headline-md text-headline-md text-on-surface flex items-center gap-2 cursor-pointer hover:opacity-80 transition-opacity duration-200">
+<span>maveli_official</span>
+<span class="material-symbols-outlined text-primary text-xl" data-weight="fill">verified</span>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+<div class="flex items-center gap-4 text-on-surface cursor-pointer">
+<span class="material-symbols-outlined hover:opacity-80 transition-opacity duration-200">alternate_email</span>
+<span class="material-symbols-outlined hover:opacity-80 transition-opacity duration-200">add_box</span>
+<span class="material-symbols-outlined hover:opacity-80 transition-opacity duration-200">menu</span>
+</div>
+</nav>
+<!-- Left Sidebar (Desktop) -->
+<nav class="hidden md:flex flex-col py-8 px-3 h-screen justify-between fixed left-0 top-0 w-64 border-r border-outline-variant bg-surface z-50">
+<div>
+<div class="font-display-lg text-[24px] font-bold text-primary mb-10 px-4 cursor-pointer hover:opacity-80 transition-opacity duration-200">
+                OnamGram
+            </div>
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">home</span>
+<span class="font-body-md text-body-md">Home</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">search</span>
+<span class="font-body-md text-body-md">Search</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">explore</span>
+<span class="font-body-md text-body-md">Explore</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">movie</span>
+<span class="font-body-md text-body-md">Reels</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">chat_bubble</span>
+<span class="font-body-md text-body-md">Messages</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">favorite</span>
+<span class="font-body-md text-body-md">Notifications</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">add_box</span>
+<span class="font-body-md text-body-md">Create</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface font-bold scale-105 transition-transform bg-surface-container-high rounded-xl" href="#">
+<span class="material-symbols-outlined" data-weight="fill">person</span>
+<span class="font-body-md text-body-md">Profile</span>
+</a>
+</div>
+</div>
+<div>
+<a class="flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl transition-colors duration-200 group" href="#">
+<span class="material-symbols-outlined group-hover:scale-105 transition-transform">menu</span>
+<span class="font-body-md text-body-md">More</span>
+</a>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="w-full md:ml-64 min-h-screen flex justify-center pb-20 md:pb-0">
+<div class="w-full max-w-[935px] px-4 md:px-5 pt-8">
+<!-- Profile Header -->
+<header class="flex flex-col md:flex-row gap-8 mb-12">
+<div class="flex justify-center md:justify-start md:mr-8 shrink-0">
+<div class="story-ring w-32 h-32 md:w-[150px] md:h-[150px] cursor-pointer">
+<img alt="Profile Picture" class="w-full h-full rounded-full border-4 border-surface object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTieqTw60pePw2P1GjRk2gm3EUygrfI5eH5qTJgefugnREZjTJHcr3AygN3B2TizAyvIbEYwOTG8dYwhNUuezKRxMQ09FPRNVS9KMOxL4prTBghc8N9SYIANaVwQDmedUTCPN6bb44W2ey9ZDURy4XOTqmWZZUoNr1NUNekZ6IPiYw6RylbgLU7NjjNiVajbnf_RdBEoLf5kFovOAm7szRIinnO_GZUMtoREFLhW35lY7OkZeerE8FEQ"/>
+</div>
+</div>
+<div class="flex flex-col gap-5 w-full">
+<div class="flex flex-col md:flex-row md:items-center gap-4">
+<div class="flex items-center gap-2 cursor-pointer hover:opacity-80 transition-opacity">
+<h2 class="text-xl md:text-2xl font-normal text-on-surface">maveli_official</h2>
+<span class="material-symbols-outlined text-tertiary-container text-xl" data-weight="fill" title="Verified">verified</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="bg-primary text-on-primary px-4 py-1.5 rounded-lg font-label-sm text-label-sm hover:scale-[1.02] transition-transform duration-300">Follow</button>
+<button class="bg-surface-variant text-on-surface px-4 py-1.5 rounded-lg font-label-sm text-label-sm hover:bg-surface-container-high transition-colors">Message</button>
+<button class="p-1 hover:opacity-80 cursor-pointer">
+<span class="material-symbols-outlined">more_horiz</span>
+</button>
+</div>
+</div>
+<ul class="hidden md:flex gap-10 font-body-md text-body-md">
+<li><span class="font-semibold text-on-surface">1,008</span> posts</li>
+<li class="cursor-pointer hover:opacity-80"><span class="font-semibold text-on-surface">250K</span> followers</li>
+<li class="cursor-pointer hover:opacity-80"><span class="font-semibold text-on-surface">108</span> following</li>
+</ul>
+<div class="font-body-md text-body-md text-on-surface">
+<h1 class="font-semibold">King Mahabali 👑</h1>
+<p class="whitespace-pre-line text-on-surface-variant mt-1">King of Kerala's Golden Era 🌴 | Back every Onam 🌼 | Peace • Equality • Happiness | 📍 Kerala, India | #Onam #Maveli #Mahabali</p>
+<a class="text-tertiary font-semibold hover:underline mt-1 inline-flex items-center gap-1 group" href="#">
+<span class="material-symbols-outlined text-[14px] group-hover:scale-110 transition-transform">link</span>
+                            maveli.kerala
+                        </a>
+</div>
+</div>
+</header>
+<!-- Mobile Stats -->
+<ul class="flex md:hidden justify-around border-t border-outline-variant py-3 font-body-md text-body-md text-center">
+<li class="flex flex-col"><span class="font-semibold text-on-surface">1,008</span> <span class="text-on-surface-variant text-sm">posts</span></li>
+<li class="flex flex-col cursor-pointer"><span class="font-semibold text-on-surface">250K</span> <span class="text-on-surface-variant text-sm">followers</span></li>
+<li class="flex flex-col cursor-pointer"><span class="font-semibold text-on-surface">108</span> <span class="text-on-surface-variant text-sm">following</span></li>
+</ul>
+<!-- Story Highlights -->
+<div class="flex gap-4 md:gap-8 overflow-x-auto pb-4 mb-10 scrollbar-hide">
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] rounded-full border border-outline-variant p-[2px] group-hover:opacity-80 transition-opacity">
+<img alt="🌼 Onam Highlight" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzcqXm8WvvLLY8dR1DBfBPc0o5p0Tl8xOSZU6OGaseGPD12DaYh0eESdlrEJIY0ZhuIAjvdam6CfuVFuc76zTYbz4z51KD0S9VqXZTwXKQyFi_zg7GLmjarf97ZLraMpDXXc8xBTVPgxrhhfD3NoohLNRyZzK3vX019du8M7wh8rtPQKmVYGLxM-I6HYclL7Ee7RTeaoGUV6-8kmUolWFVEUGRWNq86o_V8vVICZr_kYnHB0964MKJ6w"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface text-center font-normal truncate w-full">🌼 Onam</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] rounded-full border border-outline-variant p-[2px] group-hover:opacity-80 transition-opacity">
+<img alt="🍚 Sadya Highlight" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtQs74-WcAN8KxWBbsfW0_dVnTHhbFM4cad67YxkkHMexmrddMELtvwVmg053P7eWkKgqm4QGjLdV_HaTD8U_7d-5cjGUYQHlxU0Q9RPqx58CV_UB_AirB__0VCazUkUTDSiobymXboy5TAQ8vRG20tqmk98kSwkxS1zlVhQdozbC4lDzmiYBIijiMRYC1Pd5U7LLiJ2fSh_AZFpGQoiLxE8wdaPdheaepckuAEGFfWU1wx_vRzXlEAA"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface text-center font-normal truncate w-full">🍚 Sadya</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] rounded-full border border-outline-variant p-[2px] group-hover:opacity-80 transition-opacity">
+<img alt="👑 Kingdom Highlight" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6YJDHyikBA4B4XeCElnW0Ytih_5ffqkE89iHsNJfdiXoYugN6ycfvLCUVAiUpq72bFA_UNBI8bzpWVWkXVkGZb0ZC8sbdOR1Mi0TN65ixhzcZKqSsJZo0T9rEWAFmp7lexg7XHNBWFI-odzbiRqpIbBBfRmLUiM8vSI6GZXpwOSocUUmjh2Oyoedz9Q6lSW01q75NdjMOa3tipGTqfXrk4gNEoY8ck4F_6lZQH0kCCw4cMW4z19Gjdg"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface text-center font-normal truncate w-full">👑 Kingdom</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] rounded-full border border-outline-variant p-[2px] group-hover:opacity-80 transition-opacity">
+<img alt="🌴 Kerala Highlight" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn4iA-WjJ2dVRF4amJqUXgr8aoeEKjVnKwjpiwitoNdSNbLA9SYwAKCn6foByiGBSHUftMD40OgRVtNG3TjumCl-JF4ozQlWW6t7GGPb1EUZcCQlH0Lpc4yY8dKyGuA7lRKUtKgehEbjRv0GG6bKHAAx4xBfXLhyQ9ID0W27fc36ODJwiJ2Bs_MCwP0fTeGTeuP3Bimay5VRmYsO4O3fqXINceMNHWHKkTTgBjHe62QiwV3nnjDQbG2g"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface text-center font-normal truncate w-full">🌴 Kerala</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] rounded-full border border-outline-variant p-[2px] group-hover:opacity-80 transition-opacity">
+<img alt="❤️ People Highlight" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV4UwDGA7-LM3iUqQWEQkAJDoR52LpvUMRTseJYAZOifQp9_DcVcJMpuYhmu7k5dlZwSeMS0YWjXuO_xSvVMGRwXE-plXsXBZmrXFqQOHCDF9RDX-kM73XTpMf2bopk6yucJL8fQCYVdQbV4DFXWuPEN0BvQxamS7IyCaqec9bGONbiv79Rc8NSLmsxQkhPkv76Nagp-68ZAxla9HirkcAutcO_5Kr9TF8jgvMi9T4iKTyF0RBsMpUvw"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface text-center font-normal truncate w-full">❤️ People</span>
+</div>
+<div class="flex flex-col items-center gap-2 cursor-pointer group shrink-0 w-[72px] md:w-[85px]">
+<div class="w-[64px] h-[64px] md:w-[77px] md:h-[77px] rounded-full border border-outline-variant p-[2px] group-hover:opacity-80 transition-opacity">
+<img alt="📸 Memories Highlight" class="w-full h-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8JIclj1KCuwLFu9G5fo3nVYXTPOAKbv5YQoR3T9FVXU-OP_0WR38GbbIkmq1sEmfg17gP9cSLEAXaCFlyMX5bDZLWRbo6AC3QCh3SVwJyD8bzag86aPCvWXC-l6RvvJI19PcUjpa8lmNu6be4GAgjzi3aXdJi-y0_KspNK1bCwAOPP5sOj-3M4enFY33sC1xA5Ngk-bNIi7m2rtiFD46aYHD6bgicePWu-neel2t0bYxIwZQAFDGxRw"/>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface text-center font-normal truncate w-full">📸 Memories</span>
+</div>
+</div>
+<!-- Tabs -->
+<div class="flex justify-center border-t border-outline-variant text-sm font-semibold tracking-widest text-on-surface-variant uppercase">
+<div class="flex gap-12 md:gap-16">
+<a class="flex items-center gap-2 h-[52px] border-t border-on-surface text-on-surface" href="#">
+<span class="material-symbols-outlined text-[16px]">grid_on</span>
+<span class="hidden md:inline font-label-sm">Posts</span>
+</a>
+<a class="flex items-center gap-2 h-[52px] hover:opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[16px]">movie</span>
+<span class="hidden md:inline font-label-sm">Reels</span>
+</a>
+<a class="flex items-center gap-2 h-[52px] hover:opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[16px]">assignment_ind</span>
+<span class="hidden md:inline font-label-sm">Tagged</span>
+</a>
+</div>
+</div>
+<!-- Posts Grid -->
+<div class="grid grid-cols-3 gap-1 md:gap-7 pb-8">
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Maveli's Return" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8JIclj1KCuwLFu9G5fo3nVYXTPOAKbv5YQoR3T9FVXU-OP_0WR38GbbIkmq1sEmfg17gP9cSLEAXaCFlyMX5bDZLWRbo6AC3QCh3SVwJyD8bzag86aPCvWXC-l6RvvJI19PcUjpa8lmNu6be4GAgjzi3aXdJi-y0_KspNK1bCwAOPP5sOj-3M4enFY33sC1xA5Ngk-bNIi7m2rtiFD46aYHD6bgicePWu-neel2t0bYxIwZQAFDGxRw"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>12.4K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>184</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Sadya" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtQs74-WcAN8KxWBbsfW0_dVnTHhbFM4cad67YxkkHMexmrddMELtvwVmg053P7eWkKgqm4QGjLdV_HaTD8U_7d-5cjGUYQHlxU0Q9RPqx58CV_UB_AirB__0VCazUkUTDSiobymXboy5TAQ8vRG20tqmk98kSwkxS1zlVhQdozbC4lDzmiYBIijiMRYC1Pd5U7LLiJ2fSh_AZFpGQoiLxE8wdaPdheaepckuAEGFfWU1wx_vRzXlEAA"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>45.2K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>892</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Modern Maveli" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6YJDHyikBA4B4XeCElnW0Ytih_5ffqkE89iHsNJfdiXoYugN6ycfvLCUVAiUpq72bFA_UNBI8bzpWVWkXVkGZb0ZC8sbdOR1Mi0TN65ixhzcZKqSsJZo0T9rEWAFmp7lexg7XHNBWFI-odzbiRqpIbBBfRmLUiM8vSI6GZXpwOSocUUmjh2Oyoedz9Q6lSW01q75NdjMOa3tipGTqfXrk4gNEoY8ck4F_6lZQH0kCCw4cMW4z19Gjdg"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>38.1K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>540</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Kerala Landscape" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn4iA-WjJ2dVRF4amJqUXgr8aoeEKjVnKwjpiwitoNdSNbLA9SYwAKCn6foByiGBSHUftMD40OgRVtNG3TjumCl-JF4ozQlWW6t7GGPb1EUZcCQlH0Lpc4yY8dKyGuA7lRKUtKgehEbjRv0GG6bKHAAx4xBfXLhyQ9ID0W27fc36ODJwiJ2Bs_MCwP0fTeGTeuP3Bimay5VRmYsO4O3fqXINceMNHWHKkTTgBjHe62QiwV3nnjDQbG2g"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>22.5K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>210</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Pookalam" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzcqXm8WvvLLY8dR1DBfBPc0o5p0Tl8xOSZU6OGaseGPD12DaYh0eESdlrEJIY0ZhuIAjvdam6CfuVFuc76zTYbz4z51KD0S9VqXZTwXKQyFi_zg7GLmjarf97ZLraMpDXXc8xBTVPgxrhhfD3NoohLNRyZzK3vX019du8M7wh8rtPQKmVYGLxM-I6HYclL7Ee7RTeaoGUV6-8kmUolWFVEUGRWNq86o_V8vVICZr_kYnHB0964MKJ6w"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>18.9K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>145</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Maveli Selfie" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCizwg6ldYhgVmV4lohuZKmU_QnaM-26Lj04uBQ4LqN4nnu3ccWSp9KTj4oeBvev34-WS7jjLjjYl9k9SgiRecqJXY6t5_k6QDJHJS1CnFgeR26cQxOJ3jkZUQI4xm1lYjh30_pxMbIwrVc9_8bCbdcJXQQjhWIomTyniCIp3ddt6B_pzuaZI-PAKZkRb6XNs1XOuC2jhoCiJcZzuiSGhmleS7jvKsoUn2SnYM6cZiSBhEwDviZzZtufA"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>56.7K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>1.2K</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="People" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV4UwDGA7-LM3iUqQWEQkAJDoR52LpvUMRTseJYAZOifQp9_DcVcJMpuYhmu7k5dlZwSeMS0YWjXuO_xSvVMGRwXE-plXsXBZmrXFqQOHCDF9RDX-kM73XTpMf2bopk6yucJL8fQCYVdQbV4DFXWuPEN0BvQxamS7IyCaqec9bGONbiv79Rc8NSLmsxQkhPkv76Nagp-68ZAxla9HirkcAutcO_5Kr9TF8jgvMi9T4iKTyF0RBsMpUvw"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>29.3K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>302</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Thiruvonam Celebration" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7Inn2g1OVevSOfOxT4jLCS_DVmmbqz9KsMqQMNUgxo4Up52Uh8_u--Jm4YnDDGxeBlhtyp6ih27lJ3R51Y7bux7BR8GeWLTk5Swxm69_QMK2rOc_TRz-RWHAnMK4I29l7OSH1o_I4kQYc5Sj-I9qJj2uO1NNSAV2kRHV9BEZYpLH49w6WHyChA0QE_5hryxnI2fCbTxj2dbZ5feBE2dNrrkefmOhk_1E1zgQkaPiR2Jds_h45jiKSfg"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>61.2K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>850</span>
+</div>
+</div>
+</div>
+<div class="aspect-square relative group cursor-pointer overflow-hidden bg-surface-variant">
+<img alt="Humorous Meme" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjY8-r6au74iDHSRF8JjBTbXfVhduyqCZETJPIKpJk-r0HrhbevYDU-dccOF5d4lnTFy5VR6h65Cs8QAvibZHdMn47JMT7QLP7S0_vnUYzEwlUA7VSHUNA2rlkcwY7NA6ihYhLP9QqgxlVpFPFtCKtvb-shmwSRW9WF4JE_0dVojbVmxW221DS7PbkcgLy3miO-zV4b-UAeDWhloUSeD1dqt6d6wTPkP8lPUyLqjyzj67ZAoJQLb203w"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-6 text-white font-semibold">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+<span>88.5K</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined" data-weight="fill">mode_comment</span>
+<span>2.4K</span>
+</div>
+</div>
+</div>
+</div>
+<footer class="flex flex-col items-center gap-4 py-8 text-on-surface-variant font-label-sm text-xs md:text-sm">
+<div class="flex flex-wrap justify-center gap-x-4 gap-y-2">
+<a class="hover:underline" href="#">Meta</a>
+<a class="hover:underline" href="#">About</a>
+<a class="hover:underline" href="#">Blog</a>
+<a class="hover:underline" href="#">Jobs</a>
+<a class="hover:underline" href="#">Help</a>
+<a class="hover:underline" href="#">API</a>
+<a class="hover:underline" href="#">Privacy</a>
+<a class="hover:underline" href="#">Terms</a>
+<a class="hover:underline" href="#">Locations</a>
+<a class="hover:underline" href="#">Instagram Lite</a>
+<a class="hover:underline" href="#">Threads</a>
+<a class="hover:underline" href="#">Contact Uploading &amp; Non-Users</a>
+<a class="hover:underline" href="#">Meta Verified</a>
+</div>
+<div class="flex gap-4">
+<select class="bg-transparent text-on-surface-variant border-none text-xs cursor-pointer focus:ring-0">
+<option>English</option>
+</select>
+<span>© 2024 Instagram from Meta</span>
+</div>
+</footer>
+</div>
+</main>
+<!-- Bottom Navigation (Mobile) -->
+<nav class="w-full h-12 md:hidden flex items-center justify-around fixed bottom-0 z-50 bg-surface border-t border-outline-variant">
+<a class="p-2 text-on-surface-variant hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="p-2 text-on-surface-variant hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined">search</span>
+</a>
+<a class="p-2 text-on-surface-variant hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined">movie</span>
+</a>
+<a class="p-2 text-on-surface-variant hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined">add_box</span>
+</a>
+<a class="p-2 rounded-full overflow-hidden w-8 h-8 border border-on-surface" href="#">
+<img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTieqTw60pePw2P1GjRk2gm3EUygrfI5eH5qTJgefugnREZjTJHcr3AygN3B2TizAyvIbEYwOTG8dYwhNUuezKRxMQ09FPRNVS9KMOxL4prTBghc8N9SYIANaVwQDmedUTCPN6bb44W2ey9ZDURy4XOTqmWZZUoNr1NUNekZ6IPiYw6RylbgLU7NjjNiVajbnf_RdBEoLf5kFovOAm7szRIinnO_GZUMtoREFLhW35lY7OkZeerE8FEQ"/>
+</a>
+</nav>
+</body></html>
